@@ -10,7 +10,7 @@
     "vue": "^3.2.25"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.4",
+    "@vitejs/plugin-vue": "^6.0.0",
     "@vue/compiler-sfc": "^3.2.25",
     "autoprefixer": "^10.2.5",
     "postcss": "^8.2.12",
